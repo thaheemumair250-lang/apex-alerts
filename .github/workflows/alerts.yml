@@ -16,8 +16,8 @@ jobs:
       - name: Check signals
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-          TD_KEY: ${{ secrets.TD_KEY }}
-          SYMBOLS: "BTCUSDT"
+          TD_KEY: ${{ secrets.TWELVE_DATA_KEY }}
+          SYMBOLS: "BTCUSDT,XAU/USD"
           TF: "15"
           HTF_NEED: "2"
         run: python apex_alerts.py once
